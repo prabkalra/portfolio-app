@@ -2,7 +2,7 @@ export default function Navbar() {
   return (
     <nav className="container-prose sticky top-0 z-50 py-4">
       <div className="glass flex items-center justify-between rounded-2xl px-4 py-3">
-        <a href="#home" className="text-lg font-bold tracking-tight">Prabhpreet Singh</a>
+        <a href="#home" className="text-lg font-bold tracking-tight">Prab Kalra</a>
         <div className="hidden sm:flex items-center gap-6 text-sm">
           <a href="#work" className="hover:text-[var(--color-secondary)] transition-colors">Work Experience</a>
           <a href="#education" className="hover:text-[var(--color-secondary)] transition-colors">Education</a>
