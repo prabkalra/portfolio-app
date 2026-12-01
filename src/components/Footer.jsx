@@ -11,7 +11,7 @@ export default function Footer() {
           </div>
           <div>
             <p className="text-sm font-medium text-white">Address</p>
-            <p className="text-xs text-white/60">Edmonton, AB, Canada</p>
+            <p className="text-xs text-white/60">Canada</p>
           </div>
         </a>
         <a href="tel:+15145686633" className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 p-4 hover:bg-white/10 transition-colors">
@@ -33,7 +33,7 @@ export default function Footer() {
           </div>
           <div>
             <p className="text-sm font-medium text-white">Email</p>
-            <p className="text-xs text-white/60">prabhpreet429@gmail.com</p>
+            <p className="text-xs text-white/60">prabkalra429@gmail.com</p>
           </div>
         </a>
         <a href="https://www.linkedin.com/in/prabhpreet-s/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/5 p-4 hover:bg-white/10 transition-colors">
@@ -44,12 +44,12 @@ export default function Footer() {
           </div>
           <div>
             <p className="text-sm font-medium text-white">LinkedIn</p>
-            <p className="text-xs text-white/60">prabhpreet-s</p>
+            <p className="text-xs text-white/60">prab-kalra</p>
           </div>
         </a>
       </div>
       <div className="text-center">
-        © {new Date().getFullYear()} Prabhpreet Singh
+        © {new Date().getFullYear()} Prab Kalra
       </div>
     </footer>
   )
